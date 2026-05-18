@@ -29,7 +29,7 @@ const timeline = [
     role: 'Modern Web Application Development',
     location: 'Karachi, Pakistan',
     type: 'Professional Course',
-    date: '2025 - 2026',
+    date: '2025 - present',
     icon: GraduationCap,
     image: experienceLogos[1],
     color: '#3b82f6'
@@ -39,7 +39,7 @@ const timeline = [
     role: 'Agentic AI',
     location: 'Karachi, Pakistan',
     type: 'Advanced AI Program',
-    date: '2025 - Present',
+    date: '2025 - 2026',
     icon: GraduationCap,
     image: experienceLogos[2],
     color: '#6366f1'
