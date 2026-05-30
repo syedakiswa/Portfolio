@@ -5,6 +5,7 @@
 
 import React, { useState, useEffect } from 'react';
 import { motion, useScroll, useSpring } from 'motion/react';
+import { Analytics } from '@vercel/analytics/react';
 import { Navbar } from './components/Navbar';
 import { Hero } from './components/Hero';
 import { About } from './components/About';
@@ -66,6 +67,9 @@ export default function App() {
 
       {/* Custom Background noise/texture */}
       <div className="fixed inset-0 pointer-events-none z-0 opacity-[0.03] bg-repeat" style={{ backgroundImage: 'url("https://www.transparenttextures.com/patterns/p6.png")' }} />
+      
+      {/* Vercel Web Analytics */}
+      <Analytics />
     </div>
   );
 }
